@@ -1,0 +1,55 @@
+.header {
+  padding: 16px 32px;
+  background-color: #ff7043;
+  color: black;
+}
+
+/* Left section holds logo + search */
+.left-section {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+/* Logo */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-icon {
+  font-size: 28px;
+}
+
+.logo h2 {
+  margin: 0;
+  font-weight: 600;
+}
+
+/* Search box */
+.search-box {
+  display: flex;
+}
+
+.search-box input {
+  padding: 10px 14px;
+  width: 260px;
+  border: none;
+  outline: none;
+  border-radius: 6px 0 0 6px;
+}
+
+.search-box button {
+  padding: 10px 18px;
+  border: none;
+  cursor: pointer;
+  border-radius: 0 6px 6px 0;
+  background-color: grey;
+  color: ;
+  font-weight: 600;
+}
+
+.search-box button:hover {
+  background-color: #ffe0d3
+}

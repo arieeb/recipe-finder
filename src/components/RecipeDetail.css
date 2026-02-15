@@ -1,0 +1,36 @@
+.recipe-detail-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.recipe-detail {
+  background: white;
+  padding: 30px;
+  width: 90%;
+  max-width: 700px;
+  border-radius: 12px;
+  overflow-y: auto;
+  max-height: 90vh;
+}
+
+.recipe-detail img {
+  width: 100%;
+  border-radius: 10px;
+  margin: 20px 0;
+}
+
+.close-btn {
+  float: right;
+  border: none;
+  background: none;
+  font-size: 18px;
+  cursor: pointer;
+}
